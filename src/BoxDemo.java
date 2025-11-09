@@ -2,7 +2,7 @@ public class BoxDemo {
     public static void main(String[] args) {
         Box mybox1 = new Box();
         Box mybox2 = new Box();
-        double vol;
+        //double vol;
 
         //assigning values to mybox1 instance variables
         mybox1.width=2;
@@ -15,11 +15,11 @@ public class BoxDemo {
         mybox2.depth=5;
 
         //display the volume of the first box
-        vol = mybox1.volume();
-        System.out.println("Volume is " + vol);
+        //vol = mybox1.volume();
+        System.out.println("Volume is " + mybox1.volume());
 
         //display the volume of the second box
-        vol = mybox2.volume();
-        System.out.println("Volume is " + vol);
+        //vol = mybox2.volume();
+        System.out.println("Volume is " + mybox2.volume());
     }
 }
